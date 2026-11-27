@@ -1,11 +1,11 @@
-{
+﻿{
   "updated_at": "2026-11-27",
   "boards": [
     {
       "id": "heltec_v4_ble",
       "name": "Heltec WiFi LoRa 32 V4 / V4.3 (BLE)",
       "chip": "esp32s3",
-      "version": "1.87",
+      "version": "1.86",
       "changelog": "Актуальная прошивка ноды VneSeti",
       "segments": [
         { "offset": "0x0", "path": "heltec_v4_ble/rnode_firmware_heltec32v4pa.bootloader" },
