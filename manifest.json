@@ -1,0 +1,33 @@
+{
+  "updated_at": "2026-11-27",
+  "boards": [
+    {
+      "id": "heltec_v4_ble",
+      "name": "Heltec WiFi LoRa 32 V4 / V4.3 (BLE)",
+      "chip": "esp32s3",
+      "version": "1.80",
+      "changelog": "Актуальная прошивка ноды VneSeti",
+      "segments": [
+        { "offset": "0x0", "path": "heltec_v4_ble/rnode_firmware_heltec32v4pa.bootloader" },
+        { "offset": "0x8000", "path": "heltec_v4_ble/rnode_firmware_heltec32v4pa.partitions" },
+        { "offset": "0xe000", "path": "heltec_v4_ble/rnode_firmware_heltec32v4pa.boot_app0" },
+        { "offset": "0x10000", "path": "heltec_v4_ble/rnode_firmware_heltec32v4pa.bin" },
+        { "offset": "0x210000", "path": "heltec_v4_ble/console_image.bin" }
+      ]
+    },
+    {
+      "id": "lilygo_t3_v21",
+      "name": "LilyGO TTGO LoRa32 T3 V2.1",
+      "chip": "esp32",
+      "version": "1.80",
+      "changelog": "Актуальная прошивка ноды VneSeti",
+      "segments": [
+        { "offset": "0x1000", "path": "lilygo_t3_v21/rnode_firmware_lora32v21.bootloader" },
+        { "offset": "0x8000", "path": "lilygo_t3_v21/rnode_firmware_lora32v21.partitions" },
+        { "offset": "0xe000", "path": "lilygo_t3_v21/rnode_firmware_lora32v21.boot_app0" },
+        { "offset": "0x10000", "path": "lilygo_t3_v21/rnode_firmware_lora32v21.bin" },
+        { "offset": "0x210000", "path": "lilygo_t3_v21/console_image.bin" }
+      ]
+    }
+  ]
+}
