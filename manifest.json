@@ -19,7 +19,7 @@
       "id": "lilygo_t3_v21",
       "name": "LilyGO TTGO LoRa32 T3 V2.1",
       "chip": "esp32",
-      "version": "1.80",
+      "version": "1.86",
       "changelog": "Актуальная прошивка ноды VneSeti",
       "segments": [
         { "offset": "0x1000", "path": "lilygo_t3_v21/rnode_firmware_lora32v21.bootloader" },
